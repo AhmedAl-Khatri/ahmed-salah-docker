@@ -1,0 +1,13 @@
+{
+  "name": "render-docker-arabic-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "موقع عربي بسيط يعمل داخل حاوية Docker على منصة Render للطالب أحمد صلاح علي قاسم",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
