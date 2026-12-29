@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>موقعي على Render - أحمد صلاح علي قاسم</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>موقعي الشخصي</h1>
+      <p>أحمد صلاح علي قاسم (Docker + Render)</p>
+    </header>
+
+    <main>
+      <section>
+        <h2>نبذة</h2>
+        <p>
+          مرحباً، أنا أحمد صلاح علي قاسم. هذه صفحة ويب بسيطة تعمل بخادم Node.js داخل
+          حاوية Docker عبر ملف <code>Dockerfile</code>.
+        </p>
+      </section>
+
+      <section>
+        <div class="table-head">
+          <h2>معلومات التشغيل</h2>
+          <button id="refreshBtn" type="button">تحديث</button>
+        </div>
+
+        <p id="statusText" class="status">جارٍ التحميل...</p>
+
+        <table>
+          <tbody>
+            <tr>
+              <th>الاسم</th>
+              <td id="metaStudent">أحمد صلاح علي قاسم</td>
+            </tr>
+            <tr>
+              <th>اسم الجهاز / الحاوية</th>
+              <td id="metaHost" dir="ltr">—</td>
+            </tr>
+            <tr>
+              <th>إصدار Node.js</th>
+              <td id="metaNode" dir="ltr">—</td>
+            </tr>
+            <tr>
+              <th>النظام</th>
+              <td id="metaArch" dir="ltr">—</td>
+            </tr>
+            <tr>
+              <th>المنفذ (PORT)</th>
+              <td id="metaPort" dir="ltr">—</td>
+            </tr>
+            <tr>
+              <th>مدة التشغيل</th>
+              <td id="metaUptime">—</td>
+            </tr>
+            <tr>
+              <th>وقت الخادم</th>
+              <td id="metaTime" dir="ltr">—</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <footer>
+      <p>أحمد صلاح علي قاسم - 2026</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
